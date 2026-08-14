@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Video Masterclass</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Voice Selector -->
+  <div id="voice-overlay">
+    <div id="voice-box">
+      <div class="overlay-icon">📚</div>
+
+      <h2>Create Your Masterclass</h2>
+
+      <p>
+        Choose your settings below to begin the presentation video player.
+      </p>
+
+      <button class="skip-btn main-btn" id="startVoiceBtn">
+        🔊 Start With Voice (TTS)
+      </button>
+
+      <button class="skip-btn silent-btn" id="startSilentBtn">
+        🔇 Subtitles Only
+      </button>
+
+      <div id="voice-select-wrap">
+        <p class="select-label">Select Voice Accent:</p>
+
+        <div id="voice-list-container"></div>
+
+        <button class="skip-btn def-btn" id="useDefaultVoiceBtn">
+          ⚡ Use System Default Voice
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Presentation -->
+  <div id="video-area">
+
+    <div id="stars"></div>
+
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+
+    <!-- Slide 0 -->
+    <div class="slide active" id="s0">
+      <div class="big-icon float">🚀</div>
+
+      <div class="s-tag part-tag-1">
+        Part 1 / 3
+      </div>
+
+      <div class="title">
+        Your Main Course Title<br>
+        <span class="highlight-yellow">
+          Sub-Section Name
+        </span>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="sub">
+        Short description or subtitle summarizing your topic goals
+      </div>
+    </div>
+
+    <!-- Slide 1 -->
+    <div class="slide" id="s1">
+
+      <div class="s-tag part-tag-2">
+        Part 1 • Concept
+      </div>
+
+      <div class="title">
+        Core Lesson Heading
+      </div>
+
+      <div class="card">
+        <p>
+          This is where you explain your fundamental concept.
+          Use bold tags to call out
+          <span class="hc">crucial definitions</span>
+          or formulas.
+        </p>
+      </div>
+
+      <div class="fbox formula-orange">
+        Primary Equation / Key Takeaway Text
+      </div>
+
+      <div class="clabel">
+        💡 Helpful quick tip or icon-based footnote goes here.
+      </div>
+
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide" id="s2">
+
+      <div class="s-tag part-tag-3">
+        Part 1 • Details
+      </div>
+
+      <div class="title">
+        Examples & Multi-Columns
+      </div>
+
+      <div class="card">
+        <p>
+          You can divide structured complex information into neat
+          <span class="hy">grid columns</span>
+          for easy visual comparison below.
+        </p>
+      </div>
+
+      <div class="two-col">
+
+        <div class="mc">
+          <h3>Example A</h3>
+          <p>Details or conditions for scenario A.</p>
+        </div>
+
+        <div class="mc">
+          <h3>Pro-Tip</h3>
+          <p>Crucial warnings or common mistakes.</p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide" id="s3">
+
+      <div class="big-icon float">⚙️</div>
+
+      <div class="s-tag part-tag-2">
+        Part 2 / 3
+      </div>
+
+      <div class="title">
+        Second Milestone Title<br>
+
+        <span class="highlight-pink">
+          Advanced Application
+        </span>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="sub">
+        Moving past basics to understand workflow adjustments
+      </div>
+
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="slide" id="s4">
+
+      <div class="s-tag part-tag-4">
+        Part 2 • Processing
+      </div>
+
+      <div class="title">
+        Execution & Method Steps
+      </div>
+
+      <div class="card">
+        <p>
+          Write step-by-step logic here.
+          Color code text highlights easily with custom classes.
+        </p>
+      </div>
+
+      <div class="fbox formula-pink">
+        Process: Input ➔ Transformation ➔ Output Result
+      </div>
+
+    </div>
+
+    <!-- Subtitle -->
+    <div id="subtitle-bar">
+      <div id="subtitle-text"></div>
+    </div>
+
+  </div>
+
+  <!-- Controls -->
+  <div id="controls">
+
+    <div id="prog-wrap">
+      <div id="prog-fill"></div>
+      <div id="prog-thumb"></div>
+    </div>
+
+    <div id="btn-row">
+
+      <button class="cbtn" id="rewindBtn">
+        ⏮
+      </button>
+
+      <button class="cbtn" id="playBtn">
+        ▶
+      </button>
+
+      <button class="cbtn" id="prevBtn">
+        ⏪
+      </button>
+
+      <button class="cbtn" id="nextBtn">
+        ⏩
+      </button>
+
+      <span id="time-disp">
+        0:00 / 0:00
+      </span>
+
+      <div id="spd-wrap">
+
+        <button id="spd-btn">
+          1×
+        </button>
+
+        <div id="spd-menu"></div>
+
+      </div>
+
+      <div id="slide-dots"></div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
